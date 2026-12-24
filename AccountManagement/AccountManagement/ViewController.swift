@@ -11,6 +11,7 @@ class ViewController : UIViewController {
         super.viewDidLoad()
         view.backgroundColor = .systemCyan
         dasboard()
+        print("Hey hi")
     }
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
